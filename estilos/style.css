@@ -1,5 +1,12 @@
 @charset "UTF8";
 
+
+@media screen and (max-width: 600px){
+    section#redes-sociais{
+        padding-right: 20px;
+    }
+}
+
 *{
     margin: 0px;
     padding: 0px;
@@ -61,9 +68,4 @@ section#redes-sociais img{
    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.708);
   box-sizing: border-box;
    
-}
-@media screen and (max-width: 600px){
-    section#redes-sociais{
-        padding-right: 20px;
-    }
 }
