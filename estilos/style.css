@@ -53,10 +53,6 @@ iframe#tela{
     height: 471px;
 }
 section#redes-sociais{  
-    position: fixed;
-    right: 10px;
-    top: 50%;
-    transform: translateY(-50%);
     text-align: right;
    
     
